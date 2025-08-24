@@ -3,6 +3,8 @@ import pandas as pd
 import joblib
 import os
 from sklearn.tree import DecisionTreeClassifier
+from main import app as application
+
 
 app = Flask(__name__)
 
