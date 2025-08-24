@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>+2 Student Mark Checking Portal</title>
+  <link rel="stylesheet" href="/static/style.css"/>
+</head>
+<body>
+  <div class="overlay"></div>
+  <main class="container">
+    <header>
+      <h1>+2 Student Mark Checking Portal</h1>
+      <p>Enter your details to view subject-wise marks, total, percentage, grade, and a smart comment.</p>
+    </header>
+
+    <form id="checkForm">
+      <div class="grid">
+        <label>
+          <span>Name of Student</span>
+          <input type="text" name="name" placeholder="e.g., Aarav Sharma" required/>
+        </label>
+        <label>
+          <span>Section</span>
+          <select name="section" required>
+            <option value="A">A</option>
+            <option value="B">B</option>
+            <option value="C">C</option>
+            <option value="D">D</option>
+          </select>
+        </label>
+        <label class="full">
+          <span>ID No (format: ID1001)</span>
+          <input type="text" name="idno" placeholder="ID1001" required/>
+        </label>
+      </div>
+      <button type="submit">Check Marks</button>
+    </form>
+
+    <section id="result" class="card hidden">
+      <h2>Result</h2>
+      <div id="studentMeta"></div>
+      <table id="marksTable"></table>
+      <div class="summary">
+        <div><strong>Total:</strong> <span id="total"></span></div>
+        <div><strong>Percentage:</strong> <span id="percentage"></span>%</div>
+        <div><strong>Grade:</strong> <span id="grade"></span></div>
+      </div>
+      <p class="comment" id="comment"></p>
+    </section>
+
+    <footer>
+      <small>&copy; 2025 Mark Portal • Demo project with a tiny ML model</small>
+    </footer>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
